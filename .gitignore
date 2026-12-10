@@ -1,0 +1,4 @@
+# Build outputs of the CUDA extension
+build/
+*.egg-info/
+*.so
